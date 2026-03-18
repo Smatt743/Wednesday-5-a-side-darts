@@ -1,79 +1,31 @@
-# Wednesday 5 a Side Darts League
+# Wednesday Darts League Production Starter
 
-Production-ready starter package for your darts league website.
+This is a real Next.js starter that deploys on Vercel.
 
-## What this includes
-
-- Next.js app router project
-- Supabase client setup
-- Public pages for:
-  - Home
-  - Tables
-  - Fixtures
-  - Player stats
-  - Squads
-- Admin login page
-- Admin dashboard starter
-- SQL schema
-- Seed API route for your divisions and teams
-
-## 1. Install
+## Run locally
 
 ```bash
 npm install
-```
-
-## 2. Environment variables
-
-Copy `.env.example` to `.env.local` and add:
-
-```env
-NEXT_PUBLIC_SUPABASE_URL=your-project-url
-NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
-```
-
-## 3. Create database tables
-
-In Supabase SQL Editor, run:
-
-- `supabase/schema.sql`
-
-## 4. Create your admin user
-
-In Supabase Auth:
-- enable Email sign-in
-- add user `wednesdaydarts.ashford@gmail.com`
-
-## 5. Seed divisions and teams
-
-Start the app locally:
-
-```bash
 npm run dev
 ```
 
-Then open:
+## Required environment variables
 
-```text
-http://localhost:3000/api/seed
-```
+Copy `.env.example` to `.env.local` and add:
 
-This inserts your three divisions and teams.
+- `NEXT_PUBLIC_SUPABASE_URL`
+- `NEXT_PUBLIC_SUPABASE_ANON_KEY`
 
-## 6. Deploy
+## Deploy
 
-Push to GitHub and import into Vercel.
-Add the same environment variables in Vercel project settings.
+Push to GitHub and import the repo into Vercel.
 
-## Important
+## Supabase
 
-This starter uses the anon key on the frontend, which is normal.
-Never expose your Supabase service role key in the frontend.
+Run `supabase/schema.sql` in the Supabase SQL Editor.
 
-## Next improvements
+## Notes
 
-- Row Level Security policies
-- Password reset flow
-- Match sheets
-- Separate admin-only routes with real auth checks
-- Image/logo upload
+- This package includes a valid `app` directory so Vercel can build it.
+- Public pages are ready.
+- Admin page is a starter and should be wired to live Supabase auth/data next.

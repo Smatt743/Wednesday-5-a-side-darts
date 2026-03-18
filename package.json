@@ -1,7 +1,7 @@
 {
   "name": "wednesday-darts-league",
-  "private": true,
   "version": "1.0.0",
+  "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -9,9 +9,9 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.49.8",
-    "next": "^15.2.2",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "@supabase/supabase-js": "^2.56.0",
+    "next": "15.5.3",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
   }
 }
